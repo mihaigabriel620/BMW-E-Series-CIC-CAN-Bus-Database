@@ -1,7 +1,4 @@
 # BMW-E-Series-CIC-CAN-Bus-Database
-An extensive reverse-engineering project focused on the original BMW CIC iDrive system
-
-# BMW E-Series CIC iDrive CAN Bus Database
 
 An independent, in-depth reverse-engineering project documenting the BMW CIC (Car Information Computer) iDrive system, primarily focused on BMW E-Series vehicles, with potential applicability to early F-Series vehicles equipped with CIC.
 
